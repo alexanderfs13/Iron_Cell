@@ -3,7 +3,7 @@ player_gold = 0
 player_move = 0
 player_items = ''
 player_hid_items = ''
-gate_door1 = ''
+gate_door1 = False
 
 #look into creating a save and load
 def ask(question):
@@ -83,12 +83,14 @@ while True:     #game rules
         #     print('You open the gate to a hallway with a single torch illuminating the hallway.')
         #     input('Press any key to grab torch')
         #     print('You continue down the hall.')
-    if location == 'north' and player_items == 'picklock':
+    if location == 'north' and player_items == 'picklock' and gate_door1 == False:
         print('You see a locked gate, and attempt to pick the lock.')
         input('Press enter to pick the lock')
         print('You successfully picked the lock!')
-        print('You make your way out of the door and through the hallway')
-        #if gate_door1 == true to simplify check
+        gate_door1 = True
+        print('You see a dimly lit hallway')
+    elif location == 'north' and gate_door1 == True:
+            print("A short hallway lit by a torch in a bracket on the west wall. A plate under it reads CASTLE GRIMMOOR DUNGEONS, with 'PRISONERS FED DAILY' scratched below and 'LIES' scratched below that. A dark archway lies east, and the hallway continues north.")
 
     if location == 'north' and player_items != 'picklock' :
         print('You see a locked gate.')
@@ -101,7 +103,7 @@ while True:     #game rules
         player_hid_items += 'stone_gold'
         player_gold += 5 #made it add gold once stone moved if statement may be needed to make it work with previous line
         print(f'You found 5 gold. Your gold is now {player_gold}.')
-    if location == 'south' and player_hid_items == 'stone_gold':
+    elif location == 'south' and player_hid_items == 'stone_gold':         #Bug fix repeating due to stone_gold received and with if statement would follow with item check elif to prevent from continuing
         print('You see a wall of stone and one stone is on the ground')
     if location == 'east':
         print('You see a small window, too small to see anything.')
@@ -125,4 +127,4 @@ while True:     #game rules
 
                                 #---------TO DO---------#
 
-# NEXT: 1) fix south double-print  2) use gate_door1 so unlock only happens once  3) IC-5 (torch + list for items) 4) Write start and end time
+# NEXT: 1) IC-5 (torch + list for items) 4) Write start and end time
