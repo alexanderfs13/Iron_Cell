@@ -30,8 +30,6 @@ python Start_game.py
 
 ## Known Issues
 
-- The first visit to the south wall prints two descriptions instead of one
-- The gate unlock text repeats every time you go north
 - The summary on quit shows internal item names (for example `picklock stone_gold`)
 
 ## Roadmap
