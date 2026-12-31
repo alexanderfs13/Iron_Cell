@@ -2,6 +2,10 @@
 
 A short text adventure written in Python. You wake up in a dungeon cell with no memory of how you got there. Explore, find what's hidden, and look for a way out.
 
+# About This Project
+
+I am building Iron Cell as an ongoing learning project to practice core Python fundamentals—like loops, conditionals, state tracking, and clean code structure. As a beginner, I use AI as a mentor to break down new features into structured development tickets and roadmaps, which I then implement and test myself. Note: Coding was done by myself not AI. I plan to keep expanding this codebase as I learn new concepts. 
+
 ## Status
 
 Early development. The game is playable but not finished.
