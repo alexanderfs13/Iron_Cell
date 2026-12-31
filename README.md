@@ -29,18 +29,18 @@ python Start_game.py
 - Four-direction movement with input validation (bad input re-asks)
 - Move counter
 - A picklock you can find in the west, and a locked gate in the north that the picklock opens
+- One-way progression past the gate into the hallway
 - Hidden gold behind a loose stone in the south (found once)
-- Summary of moves, gold, and items on quit
+- Multi-item inventory using a list, including a one-time torch pickup in the hallway
+- Summary of moves, gold, and capitalized items on `quit` (displays `None` when the inventory is empty)
 
 ## Known Issues
 
-- The summary on quit shows internal item names (for example `picklock stone_gold`)
+- After unlocking the gate, south, east, and repeat north don't give extra direction feedback yet.
+- There is no exit or win condition yet.
 
 ## Roadmap
 
-- Fix the known issues above
-- A torch, and an inventory that can hold more than one item
+- Add post-gate direction feedback and one-way gate cleanup
 - Chests that open once
 - A win condition (reach the exit with enough gold)
-- Character classes
-- Save and load
